@@ -1,24 +1,9 @@
-# =========================================================
+
 # Relatório CAGED | BI em Streamlit
 # Baseado em 2 longitudinais:
 # 1) caged_mov_dimensoes_longitudinal.csv
 # 2) caged_salario_medio_longitudinal.csv
-#
-# Estratégia confirmada:
-# - Linha São Paulo: SEMPRE derivada de nivel == "municipio_sp"
-#   por agregação dos municípios.
-# - Linha Brasil: soma de nivel == "uf" + SP reconstruído.
-# - Salário linhas: média aritmética municipal para SP.
-# - Mapa salário municipal: apenas mês selecionado,
-#   usar salario_medio (não mediana).
-#
-# Correção crítica de mapas:
-# - Merge municipal por chave de 6 dígitos
-#   (longitudinal sem DV vs malha com DV).
-#
-# Botão "Gerar Relatório" chama:
-#   codigo_relatorio.py
-# =========================================================
+
 
 from __future__ import annotations
 
